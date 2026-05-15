@@ -2,6 +2,7 @@
 ### D2C Fashion Brand — Customer Intelligence & Feature Engineering
 
 ---
+**Kaggle Notebook:** (https://www.kaggle.com/code/valarmorghulis30/decoding-the-customer-value)
 
 ## Project Overview
 
@@ -198,19 +199,6 @@ Start reducing discounts on Bargain Hunters only when `prev_purchases > 15`. Cus
 
 ---
 
-## How to Run
-
-### On Kaggle (recommended)
-
-1. Create a new Kaggle notebook
-2. Add the dataset under **Add Data**
-3. Upload `customer_intelligence_analysis.py` or paste its contents into a code cell
-4. Update the `pd.read_csv()` path to match your Kaggle input path:
-   ```python
-   df_raw = pd.read_csv("/kaggle/input/your-dataset-name/Dataset.csv")
-   ```
-5. Run all cells — all figures and the output CSV are saved automatically
-
 ### Locally
 
 ```bash
@@ -247,15 +235,19 @@ python customer_intelligence_analysis.py
 
 ---
 
-## Points of Contact
+### Output Images
 
-| Name | Contact |
-|---|---|
-| Achyuth | 6381774762 |
-| Dhairya Nisar | 8928149400 |
+![Image Alt](https://github.com/nikunj-max/Decoding-the-Customer-Value/blob/main/Image_01.png)
+![Image Alt](https://github.com/nikunj-max/Decoding-the-Customer-Value/blob/main/Image_02.png)
+![Image Alt](https://github.com/nikunj-max/Decoding-the-Customer-Value/blob/main/Image_03.png)
+![Image Alt](https://github.com/nikunj-max/Decoding-the-Customer-Value/blob/main/Image_04.png)
+![Image Alt](https://github.com/nikunj-max/Decoding-the-Customer-Value/blob/main/Image_05.png)
+![Image Alt](https://github.com/nikunj-max/Decoding-the-Customer-Value/blob/main/Image_06.png)
+![Image Alt](https://github.com/nikunj-max/Decoding-the-Customer-Value/blob/main/Image_07.png)
+![Image Alt](https://github.com/nikunj-max/Decoding-the-Customer-Value/blob/main/Image_08.png)
+![Image Alt](https://github.com/nikunj-max/Decoding-the-Customer-Value/blob/main/Image_09.png)
+![Image Alt](https://github.com/nikunj-max/Decoding-the-Customer-Value/blob/main/Image_10.png)
+![Image Alt](https://github.com/nikunj-max/Decoding-the-Customer-Value/blob/main/Image_11.png)
+![Image Alt](https://github.com/nikunj-max/Decoding-the-Customer-Value/blob/main/Image_12.png)
 
 ---
-
-## License
-
-This project is for academic and analytical purposes as part of a structured data analytics assignment. Dataset sourced from Kaggle under its respective licence terms.
